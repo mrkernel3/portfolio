@@ -1,9 +1,6 @@
 footer {
     display: flex;
     flex-direction: column;
-
-    justify-content: center;
-
     align-items: center;
 
 }
@@ -15,4 +12,5 @@ footer p {
 .footer-line {
     width: 100%;
 }
+
 

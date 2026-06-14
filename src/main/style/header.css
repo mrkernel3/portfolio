@@ -1,23 +1,36 @@
 header {
     display: flex;
-    align-items: center;
-
     background-color: #2c014b;
-
     height: 2.6vw;
-
     border-radius: 50px;
-
     border: 0.15vw solid white;
-
     margin-top: 1.05vw;
 }
 
-.buttons {
-    background-color: rgba(255, 255, 255, 0.5);
-
+.skills-container {
     width: 50%;
     height: 100%;
-
+    overflow: hidden;
     border-radius: 50px;
+    background: rgba(255, 255, 255, 0.5);
+    position: relative;
+}
+
+.skills {
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    height: 100%;
+    white-space: nowrap;
+    animation: marquee 9s linear infinite;
+}
+
+.skills span {
+    padding: 0 15px;
+    font-size: 1vw;
+}
+
+@keyframes marquee {
+    0%   { transform: translate3d(0, 0, 0); }
+    100% { transform: translate3d(-50%, 0, 0); }
 }
